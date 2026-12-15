@@ -1,13 +1,13 @@
 signal,banks_flagged,service_line,weight
-funding_liquidity,891,KR RAS (partial): Internal Audit of liquidity/funding risk controls; ALM advisory is another practice,10
-excess_capital,810,Refer: capital deployment / M&A (other KR practice); RAS angle = M&A compliance due diligence,5
-weak_efficiency,786,KR RAS: Robotic Process Automation (RPA) + Internal Audit process review,15
-credit_deterioration,703,KR RAS: Internal Audit loan review + CECL model validation + ALLL/CECL governance,18
+funding_liquidity,890,KR RAS (partial): Internal Audit of liquidity/funding risk controls; ALM advisory is another practice,10
+excess_capital,809,Refer: capital deployment / M&A (other KR practice); RAS angle = M&A compliance due diligence,5
+weak_efficiency,785,KR RAS: Robotic Process Automation (RPA) + Internal Audit process review,15
+credit_deterioration,702,KR RAS: Internal Audit loan review + CECL model validation + ALLL/CECL governance,18
 high_uninsured_deposits,608,KR RAS: liquidity/funding risk assessment + Internal Audit — deposit base concentrated in uninsured accounts (the SVB/Signature/First Republic profile),22
 weak_profitability,604,Refer: earnings / margin advisory (other KR practice); RAS angle = cost automation via RPA,5
 ag_concentration,447,KR RAS: agricultural loan review + credit risk review — concentration exposed to commodity-price / farm-income cycles,12
-cre_concentration,414,"KR RAS: CRE loan review, credit risk review, CECL/ALLL, CRE stress testing (>=300% of capital — supervisory concentration criteria)",20
-pre_enforcement,384,"KR RAS: PRE-ENFORCEMENT READINESS — risk assessment, Internal Audit, BSA/AML & remediation-readiness before regulators act",24
+cre_concentration,413,"KR RAS: CRE loan review, credit risk review, CECL/ALLL, CRE stress testing (>=300% of capital — supervisory concentration criteria)",20
+pre_enforcement,386,"KR RAS: PRE-ENFORCEMENT READINESS — risk assessment, Internal Audit, BSA/AML & remediation-readiness before regulators act",24
 thin_cre_cushion,375,KR RAS: CRE stress testing + capital planning — reverse stress test shows a modest CRE loss breaches well-capitalized,22
 rapid_growth,352,"KR RAS: BSA/AML scaling, Internal Audit, enterprise risk assessment; FDICIA Part 363 audit if crossing $1B, ICFR if crossing $5B",18
 cd_concentration,294,KR RAS: construction & development loan review + credit risk management (>=100% of capital — supervisory concentration criteria),20
